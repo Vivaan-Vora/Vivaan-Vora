@@ -2,13 +2,54 @@
 
 ### Skills
 
-**Languages:** Python, C++, MATLAB, C, TypeScript/JavaScript, Java, HTML/CSS, SQL
+<p align="center">
+  <b>Languages</b><br/>
+  <img src="./assets/badges/python.svg" alt="Python"/>
+  <img src="./assets/badges/cpp.svg" alt="C++"/>
+  <img src="./assets/badges/matlab.svg" alt="MATLAB"/>
+  <img src="./assets/badges/c.svg" alt="C"/>
+  <img src="./assets/badges/typescript.svg" alt="TypeScript"/>
+  <img src="./assets/badges/javascript.svg" alt="JavaScript"/>
+  <img src="./assets/badges/java.svg" alt="Java"/>
+  <img src="./assets/badges/html.svg" alt="HTML"/>
+  <img src="./assets/badges/css.svg" alt="CSS"/>
+  <img src="./assets/badges/sql.svg" alt="SQL"/>
+</p>
 
-**Frameworks & Tools:** React, FastAPI, Flask, Streamlit, REST APIs, Firebase, Docker, Git
+<p align="center">
+  <b>Frameworks &amp; Tools</b><br/>
+  <img src="./assets/badges/react.svg" alt="React"/>
+  <img src="./assets/badges/fastapi.svg" alt="FastAPI"/>
+  <img src="./assets/badges/flask.svg" alt="Flask"/>
+  <img src="./assets/badges/streamlit.svg" alt="Streamlit"/>
+  <img src="./assets/badges/rest-apis.svg" alt="REST APIs"/>
+  <img src="./assets/badges/firebase.svg" alt="Firebase"/>
+  <img src="./assets/badges/docker.svg" alt="Docker"/>
+  <img src="./assets/badges/git.svg" alt="Git"/>
+</p>
 
-**ML / AI:** PyTorch, TensorFlow, OpenCV, NumPy, scikit-learn, RAG Pipelines, Pinecone, Multi-Agent Systems, MCP Servers
+<p align="center">
+  <b>ML / AI</b><br/>
+  <img src="./assets/badges/pytorch.svg" alt="PyTorch"/>
+  <img src="./assets/badges/tensorflow.svg" alt="TensorFlow"/>
+  <img src="./assets/badges/opencv.svg" alt="OpenCV"/>
+  <img src="./assets/badges/numpy.svg" alt="NumPy"/>
+  <img src="./assets/badges/scikit-learn.svg" alt="scikit-learn"/>
+  <img src="./assets/badges/rag-pipelines.svg" alt="RAG Pipelines"/>
+  <img src="./assets/badges/pinecone.svg" alt="Pinecone"/>
+  <img src="./assets/badges/multi-agent-systems.svg" alt="Multi-Agent Systems"/>
+  <img src="./assets/badges/mcp-servers.svg" alt="MCP Servers"/>
+</p>
 
-**Hardware & CAD:** Solidworks, AutoCAD, Raspberry Pi, Arduino, Fusion 360, 3D Printing
+<p align="center">
+  <b>Hardware &amp; CAD</b><br/>
+  <img src="./assets/badges/solidworks.svg" alt="SolidWorks"/>
+  <img src="./assets/badges/autocad.svg" alt="AutoCAD"/>
+  <img src="./assets/badges/raspberry-pi.svg" alt="Raspberry Pi"/>
+  <img src="./assets/badges/arduino.svg" alt="Arduino"/>
+  <img src="./assets/badges/fusion-360.svg" alt="Fusion 360"/>
+  <img src="./assets/badges/3d-printing.svg" alt="3D Printing"/>
+</p>
 
 ### Active
 
