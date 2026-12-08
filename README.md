@@ -23,19 +23,24 @@
 <h3 align="center">Languages</h3>
 <p align="center">
   <img src="./assets/badges/python.svg" alt="Python"/>
-  <img src="./assets/badges/cpp.svg" alt="C++"/>
-  <img src="./assets/badges/matlab.svg" alt="MATLAB"/>
+  <img src="./assets/badges/java.svg" alt="Java"/>
   <img src="./assets/badges/c.svg" alt="C"/>
+  <img src="./assets/badges/cpp.svg" alt="C++"/>
   <img src="./assets/badges/typescript.svg" alt="TypeScript"/>
   <img src="./assets/badges/javascript.svg" alt="JavaScript"/>
-  <img src="./assets/badges/java.svg" alt="Java"/>
   <img src="./assets/badges/html.svg" alt="HTML"/>
   <img src="./assets/badges/css.svg" alt="CSS"/>
+  <img src="./assets/badges/matlab.svg" alt="MATLAB"/>
   <img src="./assets/badges/sql.svg" alt="SQL"/>
+  <img src="./assets/badges/perl.svg" alt="Perl"/>
+  <img src="./assets/badges/verilog.svg" alt="Verilog"/>
 </p>
 
 <h3 align="center">Frameworks &amp; Tools</h3>
 <p align="center">
+  <img src="./assets/badges/claude-code.svg" alt="Claude Code"/>
+  <img src="./assets/badges/cursor.svg" alt="Cursor"/>
+  <img src="./assets/badges/simulink.svg" alt="Simulink"/>
   <img src="./assets/badges/react.svg" alt="React"/>
   <img src="./assets/badges/fastapi.svg" alt="FastAPI"/>
   <img src="./assets/badges/flask.svg" alt="Flask"/>
@@ -61,11 +66,13 @@
 
 <h3 align="center">Hardware &amp; CAD</h3>
 <p align="center">
+  <img src="./assets/badges/pcb-board-level-design.svg" alt="PCB / Board-Level Design"/>
   <img src="./assets/badges/solidworks.svg" alt="SolidWorks"/>
   <img src="./assets/badges/autocad.svg" alt="AutoCAD"/>
-  <img src="./assets/badges/raspberry-pi.svg" alt="Raspberry Pi"/>
-  <img src="./assets/badges/arduino.svg" alt="Arduino"/>
   <img src="./assets/badges/fusion-360.svg" alt="Fusion 360"/>
+  <img src="./assets/badges/stm32.svg" alt="STM32"/>
+  <img src="./assets/badges/arduino.svg" alt="Arduino"/>
+  <img src="./assets/badges/raspberry-pi.svg" alt="Raspberry Pi"/>
   <img src="./assets/badges/3d-printing.svg" alt="3D Printing"/>
 </p>
 
