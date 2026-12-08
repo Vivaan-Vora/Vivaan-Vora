@@ -1,6 +1,6 @@
 <h1 align="center">Vivaan Vora - Robotics Engineering @ UC Santa Cruz</h1>
 
-### Active
+<h3 align="center">Active</h3>
 
 **Robotics & ML Intern (Sep 2026 - Present) @ KnowYi Technologies Inc** - Building a Python triage system that separates hardware faults from test-fixture artifacts in power-on failures. Hardened against adversarial inputs, with reproducible, hash-pinned results across Python versions.
 
@@ -8,11 +8,11 @@
 
 **Undergraduate Researcher (Jan 2026 - Present) @ Tech4Good Lab** - Designing and evaluating multi-agent orchestration systems using Google ADK and Gemini across LoopAgent, ParallelAgent, and a custom dual-runner architecture. Building RAG pipelines with Pinecone and integrating MCP servers for tool-augmented agentic workflows.
 
-### Previous
+<h3 align="center">Previous</h3>
 
 **Software Engineer Intern (Summer 2026) @ EZRE** - Built accessible payment infrastructure for blind and low-vision users. Integrated the Square POS API for itemized receipt delivery and tipping flows; validated against VoiceOver and TalkBack screen reader standards across multiple device configurations.
 
-### Technical Projects
+<h3 align="center">Technical Projects</h3>
 
 **[Routix](https://github.com/Vivaan-Vora/Routix)** - 2D and 3D warehouse navigation simulator comparing classical pathfinding against agents that learn through trial and error. Includes tools for visualizing performance and diagnosing failures across different obstacle scenarios.
 
@@ -20,9 +20,9 @@
 
 **[PID Inverted Pendulum Simulation](https://github.com/Vivaan-Vora/PID-Inverted-Pendulum-Simulation)** - Real-time simulation of a balanced inverted pendulum with a tunable feedback controller, including live visualization of system state as it stabilizes.
 
+<h3 align="center">Languages</h3>
 <p align="center">
-  <b>Languages</b><br/>
-  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/python.svg" alt="Python"/>
+  <img src="./assets/badges/python.svg" alt="Python"/>
   <img src="./assets/badges/cpp.svg" alt="C++"/>
   <img src="./assets/badges/matlab.svg" alt="MATLAB"/>
   <img src="./assets/badges/c.svg" alt="C"/>
@@ -34,9 +34,9 @@
   <img src="./assets/badges/sql.svg" alt="SQL"/>
 </p>
 
+<h3 align="center">Frameworks &amp; Tools</h3>
 <p align="center">
-  <b>Frameworks &amp; Tools</b><br/>
-  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/react.svg" alt="React"/>
+  <img src="./assets/badges/react.svg" alt="React"/>
   <img src="./assets/badges/fastapi.svg" alt="FastAPI"/>
   <img src="./assets/badges/flask.svg" alt="Flask"/>
   <img src="./assets/badges/streamlit.svg" alt="Streamlit"/>
@@ -46,9 +46,9 @@
   <img src="./assets/badges/git.svg" alt="Git"/>
 </p>
 
+<h3 align="center">ML / AI</h3>
 <p align="center">
-  <b>ML / AI</b><br/>
-  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/pytorch.svg" alt="PyTorch"/>
+  <img src="./assets/badges/pytorch.svg" alt="PyTorch"/>
   <img src="./assets/badges/tensorflow.svg" alt="TensorFlow"/>
   <img src="./assets/badges/opencv.svg" alt="OpenCV"/>
   <img src="./assets/badges/numpy.svg" alt="NumPy"/>
@@ -59,9 +59,9 @@
   <img src="./assets/badges/mcp-servers.svg" alt="MCP Servers"/>
 </p>
 
+<h3 align="center">Hardware &amp; CAD</h3>
 <p align="center">
-  <b>Hardware &amp; CAD</b><br/>
-  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/solidworks.svg" alt="SolidWorks"/>
+  <img src="./assets/badges/solidworks.svg" alt="SolidWorks"/>
   <img src="./assets/badges/autocad.svg" alt="AutoCAD"/>
   <img src="./assets/badges/raspberry-pi.svg" alt="Raspberry Pi"/>
   <img src="./assets/badges/arduino.svg" alt="Arduino"/>
@@ -70,6 +70,7 @@
 </p>
 
 <p align="center">
+  <br/><br/>
   <a href="mailto:vivora@ucsc.edu">Email</a> ·
   <a href="https://www.linkedin.com/in/vivaan-vora/">LinkedIn</a> ·
   <a href="https://github.com/Vivaan-Vora">GitHub</a>
