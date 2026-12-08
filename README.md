@@ -72,7 +72,7 @@
 </p>
 
 <p align="center">
-  <br/><br/>
+  <br/>
   <a href="mailto:vivora@ucsc.edu">Email</a> ·
   <a href="https://www.linkedin.com/in/vivaan-vora/">LinkedIn</a> ·
   <a href="https://github.com/Vivaan-Vora">GitHub</a>
