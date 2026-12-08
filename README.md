@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Languages</b><br/>
-  <img src="./assets/badges/python.svg" alt="Python"/>
+  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/python.svg" alt="Python"/>
   <img src="./assets/badges/cpp.svg" alt="C++"/>
   <img src="./assets/badges/matlab.svg" alt="MATLAB"/>
   <img src="./assets/badges/c.svg" alt="C"/>
@@ -18,7 +18,7 @@
 
 <p align="center">
   <b>Frameworks &amp; Tools</b><br/>
-  <img src="./assets/badges/react.svg" alt="React"/>
+  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/react.svg" alt="React"/>
   <img src="./assets/badges/fastapi.svg" alt="FastAPI"/>
   <img src="./assets/badges/flask.svg" alt="Flask"/>
   <img src="./assets/badges/streamlit.svg" alt="Streamlit"/>
@@ -30,7 +30,7 @@
 
 <p align="center">
   <b>ML / AI</b><br/>
-  <img src="./assets/badges/pytorch.svg" alt="PyTorch"/>
+  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/pytorch.svg" alt="PyTorch"/>
   <img src="./assets/badges/tensorflow.svg" alt="TensorFlow"/>
   <img src="./assets/badges/opencv.svg" alt="OpenCV"/>
   <img src="./assets/badges/numpy.svg" alt="NumPy"/>
@@ -43,7 +43,7 @@
 
 <p align="center">
   <b>Hardware &amp; CAD</b><br/>
-  <img src="./assets/badges/solidworks.svg" alt="SolidWorks"/>
+  <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/solidworks.svg" alt="SolidWorks"/>
   <img src="./assets/badges/autocad.svg" alt="AutoCAD"/>
   <img src="./assets/badges/raspberry-pi.svg" alt="Raspberry Pi"/>
   <img src="./assets/badges/arduino.svg" alt="Arduino"/>
