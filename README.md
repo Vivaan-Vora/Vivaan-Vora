@@ -1,7 +1,5 @@
 <h1 align="center">Vivaan Vora - Robotics Engineering @ UC Santa Cruz</h1>
 
-### Skills
-
 <p align="center">
   <b>Languages</b><br/>
   <img src="./assets/badges/spacer.svg" width="1" height="38" alt=""/><img src="./assets/badges/python.svg" alt="Python"/>
