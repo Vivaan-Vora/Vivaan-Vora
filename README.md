@@ -1,6 +1,6 @@
 <h1 align="center">Vivaan Vora - Robotics Engineering @ UC Santa Cruz</h1>
 
-<h3 align="center">Active</h3>
+<h3 align="center">Active Experiences</h3>
 
 **Robotics & ML Intern (Sep 2026 - Present) @ KnowYi Technologies Inc** - Building a Python triage system that separates hardware faults from test-fixture artifacts in power-on failures. Hardened against adversarial inputs, with reproducible, hash-pinned results across Python versions.
 
@@ -8,7 +8,7 @@
 
 **Undergraduate Researcher (Jan 2026 - Present) @ Tech4Good Lab** - Designing and evaluating multi-agent orchestration systems using Google ADK and Gemini across LoopAgent, ParallelAgent, and a custom dual-runner architecture. Building RAG pipelines with Pinecone and integrating MCP servers for tool-augmented agentic workflows.
 
-<h3 align="center">Previous</h3>
+<h3 align="center">Past Experience</h3>
 
 **Software Engineer Intern (Summer 2026) @ EZRE** - Built accessible payment infrastructure for blind and low-vision users. Integrated the Square POS API for itemized receipt delivery and tipping flows; validated against VoiceOver and TalkBack screen reader standards across multiple device configurations.
 
