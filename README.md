@@ -40,7 +40,7 @@
 
 <h3 align="center">Past Experience</h3>
 
-**Software Engineer Intern (Summer 2026) @ EZRE** - Built accessible payment infrastructure for blind and low-vision users. Integrated the Square POS API for itemized receipt delivery and tipping flows; validated against VoiceOver and TalkBack screen reader standards across multiple device configurations.
+**Software Engineer Intern (Summer 2026) @ EZRE LLC** - Built accessible payment infrastructure for blind and low-vision users. Integrated the Square POS API for itemized receipt delivery and tipping flows; validated against VoiceOver and TalkBack screen reader standards across multiple device configurations.
 
 <h3 align="center">Technical Projects</h3>
 
